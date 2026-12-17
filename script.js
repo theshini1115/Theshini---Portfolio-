@@ -37,7 +37,7 @@ const PROJECTS = [
   },
   {
     name: "Mini Supermarket POS",
-    description: "A university-related project. Replace this with one or two sentences on the problem UniFix solves and your role.",
+    description: "A simple and user-friendly web-based POS system designed to manage supermarket operations efficiently. It helps handle product management, stock monitoring, sales transactions, billing, and sales reports through a clean and responsive interface. Developed using HTML, CSS, and JavaScript.",
     tech: ["HTML", "CSS", "JavaScript"],
     image: "images/Pos.png",
     github: "https://github.com/theshini1115/Mini-supermarket-pos-frontend",
