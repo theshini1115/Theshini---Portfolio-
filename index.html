@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theshini Shihara | ICT Undergraduate &amp; Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Theshini Shihara, an ICT undergraduate at the University of Vavuniya and aspiring software developer.">
+  <meta name="theme-color" content="#0d0d12">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="snow-container"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a class="logo" href="#home" aria-label="Theshini Shihara, home">Theshini<span>.</span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a class="btn btn-sm" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="bg" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span></div>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1><span class="hi">Hi, I'm</span> Theshini Shihara</h1>
+          <p class="sub">ICT Undergraduate | Aspiring Software Developer | Creative Problem Solver</p>
+          <p class="intro">I'm an ICT undergraduate at the University of Vavuniya who enjoys turning ideas into clean, usable web experiences. I'm growing my software and web development skills one project at a time.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">View My Projects</a>
+            <!-- EDIT: put your CV file in an "assets" folder and keep this name, or change the path -->
+            <a class="btn btn-ghost" href="images\Theshini_Shihara_Perera_CV.pdf" download><i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a>
+          </div>
+        </div>
+        <figure class="avatar">
+		  <img src="images/profile.png" alt="Profile Photo">
+         
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="sec" id="about">
+      <div class="wrap">
+        <h2 class="reveal">About me</h2>
+        <div class="two reveal">
+          <div class="prose">
+            <p>I'm an ICT undergraduate pursuing a BICT (Hons) at the University of Vavuniya. Technology fascinates me because it lets one idea reach many people, and I'm most at home when I'm building something that makes a task simpler.</p>
+            <p>I'm passionate about software development and web development, and I treat every project as a chance to learn: new tools, cleaner code, better design decisions. Alongside my ICT studies, my diplomas in psychology and counseling and in English help me understand users and communicate clearly.</p>
+            <p>I'm looking for opportunities to learn from experienced teams and grow into a confident software developer.</p>
+          </div>
+          <div class="panel">
+            <h3>Strengths</h3>
+            <ul class="chips">
+              <li>Analytical problem solving</li><li>Fast, steady learner</li><li>Clear communication</li><li>User-focused thinking</li>
+            </ul>
+            <h3>Career interests</h3>
+            <ul class="chips">
+              <li>Web development</li><li>Software development</li><li>UI/UX design</li><li>Databases</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="sec alt" id="education">
+      <div class="wrap">
+        <h2 class="reveal">Education</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="badge live">In progress</span>
+            <h3>Bachelor of ICT (Hons)</h3>
+            <p>University of Vavuniya</p>
+          </li>
+        </ol>
+        <h3 class="subhead reveal">Additional qualifications</h3>
+       
+        <div class="cards3">
+          <article class="card reveal"><span class="badge">Completed</span><h4>Diploma in ICT</h4><p>Wayamba University of Sri Lanka</p></article>
+          <article class="card reveal"><span class="badge">Completed</span><h4>Diploma in Psychology and Counselling</h4><p>SITC Campus</p></article>
+          <article class="card reveal"><span class="badge">Completed</span><h4>Diploma in English</h4><p>Aquinas College of Higher Studies</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS (edit the list in script.js) -->
+    <section class="sec" id="skills">
+      <div class="wrap">
+        <h2 class="reveal">Technical skills</h2>
+        <div class="skills" id="skill-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (edit the list in script.js) -->
+    <section class="sec alt" id="projects">
+      <div class="wrap">
+        <h2 class="reveal">Projects</h2>
+        <div class="projects" id="project-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="sec" id="contact">
+      <div class="wrap">
+        <h2 class="reveal">Get in touch</h2>
+        <div class="two reveal">
+          <div>
+            <p class="lead">Have an opportunity, a project idea or a question? Send me a message and I'll get back to you.</p>
+        
+            <ul class="contact-list">
+              <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="theshini.shihara1106@gmail.com">theshini.shihara1106@gmail.com</a></li>
+              <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/theshini-shihara-a5b14b366" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><i class="fa-brands fa-github" aria-hidden="true"></i><a href="https://github.com/theshini1115" target="_blank" rel="noopener">GitHub</a></li>
+              
+            </ul>
+          </div>
+          
+          <form id="contact-form" data-to="theshini.shihara1106@gmail.com" novalidate>
+            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" required></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>&copy; <span id="year">2026</span> Theshini Shihara. All rights reserved.</p>
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/in/theshini-shihara-66b688366/ target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        <li><a href="https://github.com/theshini1115" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+ 
+        <li><a href="theshini.shihara1106@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+      </ul>
+      <a class="btn btn-ghost btn-sm" href="#top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
